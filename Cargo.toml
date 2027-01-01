@@ -1,6 +1,6 @@
 [workspace]
 members = [
-    "alacritty",
+    "shellox",
     "alacritty_terminal",
     "alacritty_config",
     "alacritty_config_derive",
